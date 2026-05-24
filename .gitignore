@@ -1,0 +1,25 @@
+# Build outputs
+*.o
+*.so
+demo_app
+tests/test_int_set
+tests/test_int_set_san
+
+# Reports (keep directory, not contents)
+reports/*.xml
+reports/*.txt
+
+# Generated documentation
+docs/html/
+docs/latex/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
