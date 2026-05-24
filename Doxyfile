@@ -1,0 +1,16 @@
+PROJECT_NAME           = "int_set"
+PROJECT_BRIEF          = "Библиотека множеств целых чисел на битовом массиве"
+PROJECT_NUMBER         = "1.0.0"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = include src
+RECURSIVE              = NO
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HTML_OUTPUT            = html
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
+TYPEDEF_HIDES_STRUCT   = NO
+JAVADOC_AUTOBRIEF      = YES
